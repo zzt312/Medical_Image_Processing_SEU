@@ -1,0 +1,14 @@
+# Build output
+x64/
+Debug/
+Release/
+.vs/
+*.ilk
+*.pdb
+*.pch
+*.obj
+*.obj.enc
+*.exe
+*.recipe
+*.aps
+ipch/
